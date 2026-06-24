@@ -1,0 +1,288 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+:root {
+    --colorDark1: #1a0533;
+    --colorDark2: #c0392b;
+    --colorLight1: #f8c8d4;
+    --colorLight2: #fff5f0;
+}
+
+.wrapper {
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    color: var(--colorLight2);
+    background-color: #1a0533;
+    background-image: linear-gradient(160deg, #1a0533 0%, #6a1040 40%, #e05a2b 80%, #f4a261 100%);
+}
+
+/* Heading and Tab Container 
+ */
+h1 {
+    text-align: center;
+    text-transform: uppercase;
+    word-spacing: 2px;
+    letter-spacing: 1.75px;
+    margin-block: 2rem;
+}
+
+.tab-container {
+    width: 90%;
+    max-width: 550px;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    margin-top: 2rem;
+}
+
+.tab {
+    cursor: pointer;
+    font-size: 0.875rem;
+    letter-spacing: 1.75px;
+    padding: 5px 8px;
+    text-transform: capitalize;
+    /* font-weight: 600; */
+}
+
+.tab.current-tab {
+    background-color: rgba(248, 200, 212, 0.35);
+    border-radius: 4px;
+}
+
+/* Tab Container Ends */
+
+/* Main Container */
+.container {
+    margin-block: 4rem;
+}
+
+.btn {
+    all: unset;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    padding: 10px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #c0392b;
+}
+
+.subContainer {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Form Container */
+.form-container {
+    width: 90%;
+    max-width: 550px;
+    margin: 0 auto;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: 0 10px;
+}
+
+.form-container.active {
+    display: flex;
+}
+
+.form-container input {
+    all: unset;
+    width: calc(100% - 80px);
+    height: 40px;
+    padding: 0 20px;
+    background-color: rgba(248, 200, 212, 0.25);
+    border-radius: 10px;
+}
+
+.form-container input:focus {
+    outline: 3px solid rgba(255, 255, 255, 0.7);
+}
+
+.form-container input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.form-container .btn {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: unset;
+    border-radius: 100%;
+}
+
+.form-container .btn img {
+    object-fit: contain;
+}
+
+/* Form Container End */
+
+/* grant Location  */
+.grantlocation {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+}
+
+.grantlocation.active {
+    display: flex;
+}
+
+.grantlocation img {
+    margin-bottom: 1.5rem;
+}
+
+.grantlocation p:first-of-type {
+    font-weight: 600;
+    font-size: 1.75rem;
+    text-align: center;
+}
+
+.grantlocation p:last-of-type {
+    font-size: 0.75rem;
+    text-align: center;
+    margin-top: 0.75rem;
+    margin-bottom: 1.75rem;
+    font-weight: 300;
+    letter-spacing: 0.75px;
+}
+
+/* Grant Location End  */
+
+.Loading-container {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem 0;
+}
+
+.Loading-container.active {
+    display: flex;
+}
+
+.Loading-container p {
+    text-transform: uppercase;
+}
+
+.user-info-container {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+}
+
+.user-info-container.active {
+    display: flex;
+}
+
+.user-info-container p {
+    font-size: 1.5rem;
+    font-weight: 200;
+}
+
+.user-info-container img {
+    height: 70px;
+    width: 70px;
+}
+
+.name {
+    display: flex;
+    align-items: center;
+    gap: 0 0.5rem;
+    margin-bottom: 0.7rem;
+}
+
+.name img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.user-info-container p[data-Temp] {
+    font-size: 2.25rem;
+    font-weight: 700;
+}
+
+.user-info-container p[data-weatherDesc] {
+    text-transform: capitalize;
+    font-size: 1.2rem;
+}
+
+.parameter-container {
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    gap: 10px 20px;
+    margin: 1.6rem auto 0;
+    flex-wrap: wrap;
+}
+
+.parameter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgba(248, 200, 212, 0.25);
+    padding: 0.8rem;
+    border-radius: 5px;
+    width: 30%;
+    max-width: 200px;
+    gap: 5px 0;
+}
+
+.parameter p {
+    font-size: 1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.parameter img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+}
+
+.parameterValue {
+    font-size: 0.8rem;
+    font-weight: 200;
+}
+
+.errorContainer {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem 0;
+    text-align: center;
+}
+
+.errorContainer.active {
+    display: flex;
+}
+
+.errorContainer p {
+    text-align: center;
+    font-size: 1rem;
+    font-weight: 400;
+    opacity: 0.85;
+}
+
+.errorContainer img {
+    width: 100%;
+    max-width: 200px;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+}
