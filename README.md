@@ -105,15 +105,6 @@ To use your own key:
 - Geolocation requires the user to **grant browser permission**
 - No 5-day forecast (current version shows today's weather only)
 
----
-
-## 🔮 Future Improvements
-
-- [ ] 5-day / 7-day forecast view
-- [ ] Toggle between Celsius and Fahrenheit
-- [ ] Weather background changes dynamically (e.g., rainy, sunny)
-- [ ] PWA support for offline access
-- [ ] Dark/Light mode toggle
 
 ---
 
@@ -125,5 +116,5 @@ This project is open source and available under the [MIT License](https://openso
 
 ## 👨‍💻 Author
 
-**Sumit**  
-Built **Weather App** with ❤️ using vanilla web technologies.
+SUMIT SAH 
+Built **Weather App** with ❤️ .
